@@ -27,24 +27,6 @@ This website serves as a space to showcase my work and share a little about my j
 - Responsive layout
 - Custom typography and visual styling
 
-## Projects
-
-### 1. GitShield
-
-An AI-powered code analysis platform that scans GitHub repositories for bugs, security issues and code quality problems.
-
-**Technologies:** Python, FastAPI, AI, SQLite
-
-[View Repository](https://github.com/UbeshKhan/GitShield)
-
-### 2. FindMyItem
-
-A campus lost-and-found platform designed to help students report and recover lost belongings. I contributed to backend development and application logic.
-
-**Technologies:** Refer to the project repository for the complete stack.
-
-[View Repository](https://github.com/SooryanshTheGreat/FindMyItem)
-
 ## Project Structure
 
 ```text
@@ -66,20 +48,6 @@ portfolio/
     │
     └── Ubesh-Khan-CV.pdf
 ```
-
-## Run Locally
-
-1. Clone the repository:
-
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-
-2. Open the project folder.
-
-3. Open `index.html` in your browser.
-
-No additional dependencies or installation required.
 
 ## Contact
 
