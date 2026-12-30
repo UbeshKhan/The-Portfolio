@@ -26,6 +26,7 @@ html {
 
 
 body {
+    zoom: 1.05;
     min-height: 100vh;
     overflow-x: hidden;
     background-color: #171512;
@@ -288,11 +289,12 @@ nav ul a:hover {
 }
 
 .coming-soon {
-    color: var(--muted);
-    font-size: 14px;
+    color: var(--cream);
+    font-size: 15px;
     margin-top: 25px;
     text-align: center;
     font-style: italic;
+    opacity: 0.9;
 }
 
 /* Social Links */
@@ -460,15 +462,6 @@ footer {
     .social-links {
         gap: 18px;
     }
-
-    .coming-soon {
-    text-align: center;
-    margin-top: 25px;
-    color: var(--spice-text);
-    font-size: 14px;
-    opacity: 0.7;
-    }
-}
 
 /* Smaller Phones */
 
