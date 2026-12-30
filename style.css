@@ -21,32 +21,37 @@
 
 html {
     scroll-behavior: smooth;
+    background: var(--background);
 }
 
+
 body {
-    background:
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: #171512;
+
+    background-image:
         linear-gradient(
-            rgba(20, 18, 15, 0.45),
-            rgba(20, 18, 15, 0.65)
+            rgba(20,18,15,0.55),
+            rgba(20,18,15,0.75)
         ),
         url("assets/images/background.jpg");
 
     background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
+    background-position: center center;
     background-repeat: no-repeat;
-    background-color: var(--background);
-
-    color: var(--ivory);
-    font-family: Arial, sans-serif;
-    line-height: 1.6;
+    background-attachment: fixed;
 }
+
+/* Typography */
 
 h1, h2, h3 {
     font-family: 'Oxelar', serif;
     font-weight: normal;
     color: var(--ivory);
 }
+
+/* Header */
 
 header {
     padding: 20px 5%;
@@ -91,6 +96,8 @@ nav ul a:hover {
     font-size: 25px;
     cursor: pointer;
 }
+
+/* Hero */
 
 .hero {
     min-height: 450px;
@@ -151,6 +158,8 @@ nav ul a:hover {
     color: var(--background);
 }
 
+/* Sections */
+
 .section {
     padding: 65px 8%;
     border-top: 1px solid var(--border);
@@ -165,6 +174,8 @@ nav ul a:hover {
     color: var(--muted);
     max-width: 650px;
 }
+
+/* Information Box */
 
 .info-box {
     background: var(--panel);
@@ -182,6 +193,8 @@ nav ul a:hover {
     color: var(--muted);
 }
 
+/* Skills */
+
 .skills-list {
     display: flex;
     flex-wrap: wrap;
@@ -195,29 +208,26 @@ nav ul a:hover {
     justify-content: center;
     min-height: 42px;
     padding: 9px 20px;
-
     border: 1px solid var(--border);
     border-radius: 30px;
-
     background: rgba(43, 41, 36, 0.65);
     color: var(--cream);
-
     font-family: Arial, sans-serif;
     font-size: 14px;
     font-weight: 500;
     line-height: 1.4;
 }
 
+/* Projects */
+
 .project {
     background: var(--panel);
     border: 1px solid var(--border);
     padding: 22px;
     margin-top: 15px;
-
     display: flex;
     align-items: center;
     gap: 25px;
-
     border-radius: 8px;
     backdrop-filter: blur(5px);
 }
@@ -255,11 +265,9 @@ nav ul a:hover {
 .project-tech span {
     display: inline-flex;
     align-items: center;
-
     padding: 5px 11px;
     border: 1px solid var(--border);
     border-radius: 20px;
-
     color: var(--cream);
     font-family: Arial, sans-serif;
     font-size: 12px;
@@ -278,6 +286,16 @@ nav ul a:hover {
 .project > a:hover {
     color: var(--cream);
 }
+
+.coming-soon {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 25px;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Social Links */
 
 .social-links {
     display: flex;
@@ -311,6 +329,8 @@ nav ul a:hover {
     color: var(--ivory);
 }
 
+/* Footer */
+
 footer {
     border-top: 1px solid var(--border);
     padding: 25px 8%;
@@ -318,10 +338,27 @@ footer {
     font-size: 13px;
 }
 
-@media (max-width: 650px) {
+/* Mobile Background */
 
+@media (max-width: 650px) {
     body {
+        background-image:
+            linear-gradient(
+                rgba(20,18,15,0.55),
+                rgba(20,18,15,0.75)
+            ),
+            url("assets/images/background-mobile.png");
+
+        background-size: 100% auto;
+        background-position: center top;
+        background-repeat: repeat-y;
         background-attachment: scroll;
+    }
+}
+
+    header {
+        position: relative;
+        z-index: 20;
     }
 
     nav ul {
@@ -355,6 +392,10 @@ footer {
         min-height: 400px;
     }
 
+    .hero h1 {
+        font-size: clamp(42px, 12vw, 65px);
+    }
+
     .hero h2 {
         font-size: 20px;
     }
@@ -366,6 +407,10 @@ footer {
     .main-btn {
         white-space: normal;
         text-align: center;
+    }
+
+    .section {
+        padding: 50px 8%;
     }
 
     .section h2 {
@@ -424,3 +469,26 @@ footer {
     opacity: 0.7;
     }
 }
+
+/* Smaller Phones */
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .project {
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .project-number {
+        font-size: 20px;
+    }
+
+    .project > a {
+        font-size: 18px;
+    }
+}
+
