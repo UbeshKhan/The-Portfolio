@@ -52,7 +52,7 @@ portfolio/
 ## Contact
 
 - **GitHub:** [UbeshKhan](https://github.com/ubeshkhan)
-- **LinkedIn:** [Ubesh Khan](https://www.linkedin.com/in/ubesh-khan-0218b13a0/)
+- **LinkedIn:** [Ubesh Khan](https://www.linkedin.com/in/ubeshkhan)
 - **Email:** ubeshkhan1024@gmail.com
 
 ---
