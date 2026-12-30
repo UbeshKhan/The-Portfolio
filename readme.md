@@ -30,7 +30,7 @@ This website serves as a space to showcase my work and share a little about my j
 ## Project Structure
 
 ```text
-portfolio/
+The-Portfolio/
 │
 ├── index.html
 ├── style.css
@@ -43,6 +43,7 @@ portfolio/
     │
     ├── images/
     │   ├── background.jpg
+    |   ├── background-mobile.png
     │   ├── uk-logo.png
     │   └── favicon.png
     │
